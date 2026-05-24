@@ -1,0 +1,17 @@
+# Datasets and Images
+organized_dataset/
+open_images_dataset/
+*.jpg
+*.jpeg
+*.png
+!assets/*.png  # Allow the README showcase images to be uploaded
+
+# Python and Environment
+__pycache__/
+*.pyc
+.env/
+venv/
+env/
+
+# OS Files
+.DS_Store
